@@ -1,0 +1,26 @@
+{
+  "name": "shiftlog",
+  "version": "1.0.0",
+  "description": "An incident handoff desk for on-call engineers",
+  "scripts": {
+    "test": "node --env-file=.env --test server/test/api.test.js",
+    "dev:server": "node --watch --env-file=.env server/index.js",
+    "dev:client": "vite client --config client/vite.config.js",
+    "build": "vite build client --config client/vite.config.js",
+    "start": "node --env-file=.env server/index.js",
+    "seed": "node --env-file=.env server/seed.js"
+  },
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongodb": "7.10.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "vite": "^6.4.6"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,82 @@
+.desk-actions,
+.brief-head,
+.life-head,
+.missing-action,
+.life-key {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.work-brief,
+.lifecycle {
+  padding: 22px;
+  margin: 0 0 22px;
+}
+.brief-head h2,
+.life-head h2 {
+  margin: 0 auto 0 0;
+}
+.brief-head label,
+.missing-action label {
+  display: grid;
+  gap: 4px;
+  color: #c4d0e2;
+  font-size: 14px;
+}
+.brief-item {
+  padding-top: 15px;
+  margin-top: 15px;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.brief-item a {
+  color: #a5e9db;
+}
+.brief-item small,
+.brief-item p,
+.work-brief [role="status"] {
+  margin-top: 8px;
+}
+.missing-action {
+  margin-top: 10px;
+  align-items: end;
+}
+.missing-action label {
+  flex: 1 1 230px;
+  color: #efc66c;
+}
+.life-head span {
+  color: #b5c4d8;
+}
+.life-bar {
+  height: 14px;
+  background: var(--hover);
+  display: flex;
+  border-radius: 5px;
+  overflow: hidden;
+  margin: 18px 0;
+}
+.life-key {
+  gap: 14px 24px;
+  font-size: 14px;
+}
+.life-key i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  margin-right: 6px;
+}
+.life-key small {
+  margin-top: 3px;
+}
+@media (max-width: 740px) {
+  .work-brief,
+  .lifecycle {
+    padding: 15px;
+  }
+  .desk-actions {
+    gap: 6px;
+  }
+}
